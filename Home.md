@@ -3,4 +3,4 @@
 
 ## Instalación
 
-[Instalacion](Instalación)
+[Instalación](Instalación)
